@@ -413,6 +413,7 @@ GameObject:
   - component: {fileID: 114139553842080666}
   - component: {fileID: 114484473669268100}
   - component: {fileID: 114272097215578306}
+  - component: {fileID: 114009768893208010}
   m_Layer: 0
   m_Name: Color Hexagons
   m_TagString: Untagged
@@ -1989,6 +1990,18 @@ TextMesh:
   m_Color:
     serializedVersion: 2
     rgba: 4278190080
+--- !u!114 &114009768893208010
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1676409040304040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adf69c2de51bd3c43bbd9bc22578ee08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _seed: 47
 --- !u!114 &114041858754485088
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -2272,6 +2285,7 @@ MonoBehaviour:
   Bomb: {fileID: 114454383462897410}
   Audio: {fileID: 114915473299363512}
   CBthing: {fileID: 114272097215578306}
+  RuleSeedable: {fileID: 114009768893208010}
   hexes:
   - {fileID: 114712979647511190}
   - {fileID: 114936388147342480}
@@ -2299,7 +2313,7 @@ MonoBehaviour:
   - {r: 0, g: 0, b: 0, a: 1}
   - {r: 1, g: 1, b: 1, a: 1}
   backing: {fileID: 1790091999367520}
-  backWithTint: {fileID: 2100000, guid: af5e11cdf0a08db45b2c2398a0e499a7, type: 2}
+  backWithTint: {fileID: 2100000, guid: 5ea0dd5e5b882bd4989f41b0be915b61, type: 2}
   colorChannels:
   - {fileID: 2100000, guid: 28941eb8aacaec3409b848256590dbc4, type: 2}
   - {fileID: 2100000, guid: 0e027048bda88ec47802fccd081cc35f, type: 2}
